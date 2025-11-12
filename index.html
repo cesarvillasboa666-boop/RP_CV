@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Repaso Parcial - Tu Nombre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Bienvenido a mi Repaso Parcial</h1>
+    <p>Explora mis secciones de perfil profesional, galería y blog personal.</p>
+  </header>
+
+  <main class="botones">
+    <a href="perfil.html" class="boton animacion1">Perfil Profesional</a>
+    <a href="galeria.html" class="boton animacion2">Galería</a>
+    <a href="blog.html" class="boton animacion3">Blog Personal</a>
+  </main>
+
+  <footer>
+    <p>Creado por <strong>Cesar Villasboa</strong> — <span id="fecha"></span></p>
+  </footer>
+
+  <script>
+    // Fecha actual automática
+    document.getElementById("fecha").innerText = new Date().toLocaleDateString();
+  </script>
+</body>
+</html>
